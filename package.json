@@ -22,7 +22,7 @@
 		"vite-plugin-ripple": "^0.2.29"
 	},
 	"dependencies": {
-		"ripple": "^0.2.29"
+		"ripple": "^0.2.76"
 	},
 	"engines": {
 		"node": ">=22.0.0"
